@@ -4,10 +4,21 @@
     ":disableRateLimiting",
     ":enablePreCommit",
     ":rebaseStalePrs",
-    "config:recommended",
-    "helpers:pinGitHubActionDigests",
+    "config:best-practices",
     "mergeConfidence:all-badges"
   ],
   "minimumReleaseAge": "7 days",
-  "minimumReleaseAgeBehaviour": "timestamp-optional"
+  "packageRules": [
+    {
+      "description": "Safe by default: patches and pins",
+      "matchUpdateTypes": ["patch", "pin", "pinDigest"],
+      "automerge": true
+    },
+    {
+      "description": "Minors only for stable (>=1.0) versions",
+      "matchUpdateTypes": ["minor"],
+      "matchCurrentVersion": "!/^0\\./",
+      "automerge": true
+    }
+  ]
 }
