@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.6](https://github.com/baprx/zed-yaml-multi-schema/compare/v0.6.5...v0.6.6) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate jsonschema to 0.67 ([#26](https://github.com/baprx/zed-yaml-multi-schema/issues/26)) ([42fffc2](https://github.com/baprx/zed-yaml-multi-schema/commit/42fffc283e2ded2b17796057093f37604de2c802))
+
 ## [0.6.5](https://github.com/baprx/zed-yaml-multi-schema/compare/v0.6.4...v0.6.5) (2026-12-12)
 
 
